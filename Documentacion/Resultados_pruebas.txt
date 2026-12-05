@@ -1,0 +1,5 @@
+Pruebas ejecutadas en el entorno de desarrollo (no hardware real):
+OK: HMAC conocido, integridad, nonce, error sensor, IPv4, HTTP autenticado y rechazo.
+OK: PBKDF2, contraseña válida/incorrecta y sal distinta.
+OK: implementación HMAC-SHA256 C++ contra vector conocido.
+Pendientes: compilación APK y sketch en sus IDE, pruebas con placa/teléfono, USB OTG, energía y validación docente.

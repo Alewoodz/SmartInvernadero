@@ -1,0 +1,4 @@
+cl.invernadero.smart.test.app-androidTest-0 C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\build\generated\res\resValues\androidTest\debug
+cl.invernadero.smart.test.app-mergeDebugAndroidTestResources-1 C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+cl.invernadero.smart.test.app-mergeDebugAndroidTestResources-2 C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+cl.invernadero.smart.test.app-debugAndroidTest-3 C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,56 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="cl.invernadero.smart"
+4    android:versionCode="4"
+5    android:versionName="3.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:2:5-67
+11-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:2:22-64
+12
+13    <uses-feature
+13-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:3:5-87
+14        android:name="android.hardware.usb.host"
+14-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:3:19-59
+15        android:required="false" />
+15-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:3:60-84
+16
+17    <application
+17-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:4:5-11:19
+18        android:allowBackup="false"
+18-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:4:120-147
+19        android:debuggable="true"
+20        android:extractNativeLibs="false"
+21        android:icon="@drawable/ic_invernadero"
+21-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:4:148-187
+22        android:label="Smart Invernadero"
+22-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:4:18-51
+23        android:testOnly="true"
+24        android:theme="@style/AppTheme"
+24-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:4:52-83
+25        android:usesCleartextTraffic="true" >
+25-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:4:84-119
+26        <activity
+26-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:5:9-10:20
+27            android:name="cl.invernadero.smart.MainActivity"
+27-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:5:19-47
+28            android:exported="true" >
+28-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:5:48-71
+29            <intent-filter>
+29-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:6:13-9:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:7:17-69
+30-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:7:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:8:17-77
+32-->C:\Users\Thebe\Desktop\SmartInvernadero_Rubrica\app\src\main\AndroidManifest.xml:8:27-74
+33            </intent-filter>
+34        </activity>
+35    </application>
+36
+37</manifest>

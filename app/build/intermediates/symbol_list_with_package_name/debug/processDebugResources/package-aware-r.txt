@@ -1,0 +1,3 @@
+cl.invernadero.smart
+drawable ic_invernadero
+style AppTheme
